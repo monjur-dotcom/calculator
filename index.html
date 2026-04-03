@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> calculator</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+        
+      <div id="app">
+   <div class="calculator">
+    <div class="toggle" onclick="toggleMode()">🌛/🌞</div>
+            <div class="display" id="display">0</div>
+            <div class="buttons"> <button class="clear" onclick="clearDisplay()">c</button>
+            <button class="operator" onclick="append('/')">/</button>
+            <button class="operator" onclick="append('*')">*</button>
+            <button class="operator" onclick="append('+')">+</button>
+            <button class="deletbtn" onclick="deleteLast()">❌</button>
+            <button class="operator" onclick="append('-')">-</button>
+
+            <button class="numbar" onclick="append('7')">7</button>
+            <button class="numbar" onclick="append('8')">8</button>
+            <button class="numbar" onclick="append('9')">9</button>
+            <button class="numbar" onclick="append('4')">4</button>
+            <button class="numbar" onclick="append('5')">5</button>
+            <button class="numbar" onclick="append('6')">6</button>
+            <button class="numbar" onclick="append('1')">1</button>
+            <button class="numbar" onclick="append('2')">2</button>
+            <button class="numbar" onclick="append('3')">3</button>
+            <button class="numbar" onclick="append('0')">0</button>
+            <button class="numbar" onclick="append('.')">.</button>
+            <button class="equal" onclick="calculate()">=</button>
+            <button onclick="clearHistory()">clear</button>
+            </div>
+            <div id="history" class="history"></div>
+        </div> 
+</div>
+<audio id="sound" src="https://www.soundjay.com/buttons/sounds/button-16.mp3"></audio>
+
+<script src="script.js"></script>  
+    </body>
+</html>
